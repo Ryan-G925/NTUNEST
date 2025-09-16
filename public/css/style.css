@@ -1,0 +1,98 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f5f5f5;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 20% 55% 25%;
+  gap: 15px;
+  padding: 15px;
+}
+
+/* 左栏 */
+.sidebar-left {
+  background: linear-gradient(to bottom, #fff6d6, #d6f5d6);
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  height: calc(100vh - 30px);
+}
+.logo-section {
+  text-align: center;
+}
+.nav-logo {
+  max-width: 80px;
+  border-radius: 50%;
+}
+.nav {
+  list-style: none;
+  padding: 0;
+}
+.nav li {
+  margin: 12px 0;
+  font-size: 16px;
+  cursor: pointer;
+}
+.nav li i {
+  margin-right: 8px;
+  color: #555;
+}
+
+/* 中栏 */
+.main {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+}
+.section-title {
+  margin-bottom: 15px;
+}
+.topics-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+.topic-card {
+  background: #fdfdfd;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 15px;
+}
+.topic-card h4 {
+  margin: 5px 0;
+}
+.topic-tag {
+  font-size: 12px;
+  background: #eee;
+  padding: 2px 6px;
+  border-radius: 8px;
+}
+
+/* 右栏 */
+.sidebar-right {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.info-card {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+.quick-link {
+  display: inline-block;
+  margin: 4px 0;
+  padding: 6px 12px;
+  background: #f0f0f0;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #333;
+}
+.quick-link:hover {
+  background: #e0e0e0;
+}
